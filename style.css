@@ -1,3 +1,65 @@
-.h1 {
-    color: aqua;
+body {
+    background-color: #282C34;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(210, 212, 214);
+}
+
+h2 {
+    color: antiquewhite;
+}
+
+p {
+    margin: 0;
+    text-indent: 1.25em;
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.div-flex {
+    display: flex;
+}
+
+.container {
+    display: flex;
+    position: relative;
+    height: 300px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-bottom {
+    padding-top: 20px;
+    position: absolute;
+    background-color: rgb(14, 35, 153);
+    color: aliceblue;
+    text-align: center;
+    top: 40px;
+    width: 150px;
+    height: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.div-top {
+    position: absolute;
+    display: flex;
+    background-color: rgb(243, 208, 10);
+    top: 60px;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.div-bottom:hover {
+    top: -10px;
+    transform: translateY(-10px);
 }
