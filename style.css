@@ -9,6 +9,8 @@ h1 {
 
 h2 {
     color: antiquewhite;
+    font-weight: bold;
+    text-align: center;
 }
 
 p {
@@ -17,6 +19,7 @@ p {
     text-align: justify;
     padding-left: 10px;
     padding-right: 10px;
+    font-weight: 400;
 }
 
 .div-flex {
@@ -62,4 +65,9 @@ p {
 .div-bottom:hover {
     top: -10px;
     transform: translateY(-10px);
+}
+
+.span-text-color {
+    color: blueviolet;
+    font-weight: 900;
 }
