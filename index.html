@@ -24,9 +24,13 @@
         <p>Кроме того, пришлось заново подумать над выбором языка: оказалось, что знания, в которых я раньше был уверен,
             сейчас не особенно полезны. В итоге я остановился на fullstack-разработке — хотя раньше это направление меня
             не слишком привлекало.</p>
-        <p> На сегодняшний день я имею не многий опыт в следующем:</p>
+        <div class='skills'>
+            <p> На сегодняшний день я имею не многий опыт в следующем:</p>
+            <button id='skills-hide'>Скрыть навыки</button>
+        </div>
+
     </h2>
-    <div class='div-flex'>
+    <div class='div-flex' id='skills'>
         <div class="container">
             <div class="div-bottom">Базовые навыки работы с разметкой HTML.</div>
             <div class="div-top">Первый навык</div>
@@ -52,10 +56,17 @@
             <div class="div-top">Шестой навык</div>
         </div>
     </div>
+    <div class='calc'>
+        <input type="number" id="inputA" placeholder="Введите первое число">
+        <input type="number" id="inputB" placeholder="Введите второе число">
+        <button id='btnCalc'>Вычислить</button>
+        <p id="resultParagraph">Сумма: </p>
+    </div>
 
-    <h2>Результат первой недели</h2>
+
     <footer></footer>
 
+    <script src='main.js'></script>
 </body>
 
 </html>

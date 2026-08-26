@@ -22,6 +22,11 @@ p {
     font-weight: 400;
 }
 
+.calc {
+    color: antiquewhite;
+    padding-left: 20px;
+}
+
 .div-flex {
     display: flex;
 }
@@ -70,4 +75,17 @@ p {
 .span-text-color {
     color: blueviolet;
     font-weight: 900;
+}
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+}
+
+.on {
+    display: block;
+}
+
+.off {
+    display: none;
 }
